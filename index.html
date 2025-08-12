@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Alchemist's Greenhouse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="workbench">
+        <header class="game-header">
+            <div id="seed-pouch-container">
+                <div id="seed-pouch">
+                    <span id="seed-count">10</span>
+                </div>
+                <p>Seeds Remaining</p>
+            </div>
+            <div class="title-container">
+                <h1>The Alchemist's Greenhouse</h1>
+            </div>
+            <div id="watering-can-container">
+                <div id="watering-can">
+                    <span id="hint-count">3</span>
+                </div>
+                <p>Hints</p>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <div id="terrarium">
+                <div id="plant-container"></div>
+            </div>
+            <div id="seed-packet" class="hidden">
+                <div class="seed-packet-art">
+                    <p class="idiom-title-on-packet"></p>
+                    <div class="seed-illustration"></div>
+                </div>
+                <p class="seed-packet-instruction">Tap to plant</p>
+            </div>
+            <div id="meaning-petals-container"></div>
+        </main>
+
+        <footer id="conservatory-shelf-container">
+            <h2>Your Conservatory</h2>
+            <div id="conservatory-shelf">
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
